@@ -1,0 +1,23 @@
+# Entorno virtual
+.venv/
+
+# Datasets (se descargan con el código de cada notebook)
+data/
+
+# Checkpoints pesados (los .pt pequeños sí se pueden subir)
+models/*.pt
+!models/.gitkeep
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Instrucciones del curso (no se publican)
+Proyecto_Final_-_Introducci_n_a_Deep_Learning.html
+
+# Plan de trabajo personal (nunca se sube al repo)
+plan.md
