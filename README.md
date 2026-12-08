@@ -21,7 +21,7 @@ Implementación, entrenamiento y análisis de **tres arquitecturas de redes neur
 ## Estructura del repositorio
 
 ```
-deep-learning-project-2025/
+deep-learning-project-2026/
 ├── README.md
 ├── requirements.txt        # Librerías y versiones exactas
 ├── notebooks/
@@ -141,8 +141,8 @@ Cada notebook es **autocontenido**: descarga sus datos, los explora, los preproc
 ### Pasos
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/f-magdiel/deep-learning-project-2025.git
-cd deep-learning-project-2025
+git clone https://github.com/f-magdiel/deep-learning-project-2026.git
+cd deep-learning-project-2026
 
 # 2. Crear un entorno virtual e instalar las dependencias
 python3.12 -m venv .venv
